@@ -17,11 +17,6 @@ Identify potentially late deliveries to support proactive monitoring and reduce 
 [Xem Interactive Dashboard trên Tableau Public](https://public.tableau.com:9443/views/DeliverySLARiskAnalysisOperationalRiskDashboard/Tngquan?:language-en-US&:sid=&:redirect-auth&:display_count=n&:origin=viz_share_link)
 ## Data and methodology
 
-- 43,739 original delivery records; 43,648 records in the modeling split (34,918 train / 8,730 evaluation).
-- Clean missing values, standardize categories, engineer time and geographic features, and construct two illustrative SLA definitions.
-- Explore operational factors using descriptive analysis, chi-square tests and ANOVA.
-- Compare Logistic Regression, Decision Tree and Random Forest using 15 predictors and stratified splitting; examine five-fold cross-validation.
-- Explore a decision threshold targeting recall of at least 80% and visualize operational risk in Tableau.
 
 ## Recorded model results
 
